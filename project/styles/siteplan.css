@@ -1,0 +1,102 @@
+:root{
+    --color-primary: #690f09;
+    --color-background: #fffbf3;
+    --color-accent: #337643;
+    --color-text: #050505;
+
+    --text: "Inter Tight", sans-serif;
+    --title: "Fredoka", sans-serif;
+
+}   
+header {
+    display: grid;
+    background-color: var(--color-primary);
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    padding: 0.5rem 1rem;
+    color: var(--color-background);
+}
+
+h1, h2, h3{
+    font-family: var(--title);
+
+}
+h2{
+    border-bottom: 3px solid var(--color-accent);
+    width: fit-content;
+    padding-bottom: 4px;
+}
+
+main{
+    background-color: var(--color-background);
+}
+
+p{
+ font-family: var(--text);   
+}
+
+em{
+    background-color: var(--color-accent);
+    color: var(--color-background);
+}
+
+.color-palette{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.color-palette > div{
+    border: 1px solid var(--color-text);
+    border-radius: 10px;
+    padding: 1rem;
+    box-shadow: 0 2px 6px rgba(5, 5, 5, 0.08);
+}
+
+.color-palette p {
+    margin: 0.25rem 0;
+}
+
+.color-palette p:first-child{
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+
+.color-primary{
+    background-color: var(--color-primary);
+    color: var(--color-background);
+}
+
+.color-background {
+    background-color: var(--color-background);
+    color: var(--color-text);
+}
+
+.color-accent {
+    background-color: var(--color-accent);
+    color: var(--color-background);
+}
+
+.color-text {
+    background-color: var(--color-text);
+    color: var(--color-background);
+}
+
+footer {
+    background-color: var(--color-primary);
+    color: var(--color-background);
+    text-align: center;
+    padding: 1rem;
+}
+
+
+@media (max-width:768px) {
+    main {
+        max-width: 768px;
+        margin: 0 auto;
+        padding: 1rem;
+    }
+
+
+}
