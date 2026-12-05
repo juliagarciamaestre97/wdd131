@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Julia Garcia" />
+    <meta name="description"
+        content="WDD 131 - Dynamic Web Fundamentals - Julia Mariel Garcia Maestre - Form exercise test knowledge in HTML, CSS and JavaScript." />
+    <script src="scripts/form.js" defer></script>
+    <link rel="stylesheet" href="styles/form.css">
+    <title>WDD131 - Product Review Form - Julia Garcia</title>
+</head>
+
+<body>
+    <header>
+        <div>
+            <h1>Product Review</h1>
+        </div>
+    </header>
+    <main>
+        <form method="get" action="review.html" class="review-form">
+            <label for="product">Product Name</label>
+            <select id="product" name="product" required>
+                <option value="" disabled selected>Select a Product...</option>
+            </select>
+
+            <fieldset class="rating">
+                <legend>Overall Rating</legend>
+                <div class="stars">
+                    <label for="rate1">
+                        <span>&star;</span>
+                        <input type="radio" id="rate1" name="rating" value="1" required>
+                    </label>
+                
+
+                    <label for="rate2">
+                        <span>&star;&star;</span>
+                        <input type="radio" id="rate2" name="rating" value="2" required>
+                    </label>
+
+
+                    <label for="rate3">
+                        <span>&star;&star;&star;</span>
+                        <input type="radio" id="rate3" name="rating" value="3" required>
+                    </label>
+
+
+                    <label for="rate4">
+                        <span>&star;&star;&star;&star;</span>
+                        <input type="radio" id="rate4" name="rating" value="4" required>
+                    </label>
+
+
+                    <label for="rate5">
+                        <span>&star;&star;&star;&star;&star;</span>
+                        <input type="radio" id="rate5" name="rating" value="5" required>
+                    </label>
+                </div>
+            </fieldset>
+
+            <label for="installDate">Date of Installation</label>
+            <input type="date" id="installDate" name="installDate" required>
+        
+            
+            <fieldset class="checkbox">
+                <legend>Which features did you find useful in the product? (Check all that apply)</legend>
+                <label for="durability">
+                    <input type="checkbox" id="durability" name="features" value="Durability">Durability
+                </label>
+                <label for="ease">
+                    <input type="checkbox" id="ease" name="features" value="Ease of Use">Ease of Use 
+                </label>
+
+                <label for="performance">
+                    <input type="checkbox" id="performance" name="features" value="Performance"> Performance
+                </label>
+
+                <label for="design">
+                    <input type="checkbox" id="design" name="features" value="Design"> Design
+                </label>
+            </fieldset>
+            
+
+            <label for="writtenReview">Written Review<span class="optional">(Optional)</span></label>
+            <textarea id="writtenReview" name="writtenReview" rows="4"></textarea>
+        
+        
+            <label for="userName">Your Name<span class="optional">(Optional)</span></label>
+            <input type="text" id="userName" name="userName">
+        
+            <input type="submit" value="Post Review" class="submit-btn">
+        
+        </form>
+    </main>
+    <footer>
+        <p>&copy; <span id="currentyear"></span> Julia Garcia - Asuncion, Paraguay. </p>
+        <p>Last Modification: <span id="lastModified"></span></p>
+    </footer>
+</body>
+
+</html>
