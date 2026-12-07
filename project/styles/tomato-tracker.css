@@ -209,7 +209,7 @@ Tips view
 
 .card-title h2{
     align-items: center;
-    padding-bottom: none;
+    padding-bottom: 0;
 
 }
 #tip-1 {
@@ -236,7 +236,7 @@ Tips view
 }
 
 .card img {
-    width: 2OOpx;
+    width: 200px;
     height: 240px;
 }
 
