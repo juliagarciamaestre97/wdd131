@@ -7,7 +7,6 @@
     <meta name="author" content="Julia Garcia" />
     <meta name="description"
         content="WDD 131 - Dynamic Web Fundamentals - Julia Mariel Garcia Maestre - Final Project - Pomodoro Technique page to test knowledge in HTML, CSS and JavaScript." />
-    <script src="scripts/siteplan.js" defer></script>
     <script src="scripts/tomato-tracker.js" defer></script>
     <link rel="stylesheet" href="styles/tomato-tracker.css">
     <link rel="stylesheet" href="styles/tomato-tracker-large.css">
@@ -26,7 +25,7 @@
     <header>
         <div>
             <a href="home.html" aria-label="Go to Home">
-                <img src="images/icon.svg" alt="Tracker logo" width="100" height="100">
+                <img src="images/icon.svg" alt="Tracker logo" width="100" height="100" loading="lazy">
             </a>
             <h1>Tomato Tracker</h1>
         </div>
@@ -40,8 +39,36 @@
         </nav>
 
     </header>
-    <main>
-
+    <main class="tips-main">
+        <h1 class="tips">Tips</h1>
+        <section class="card">
+            <h2 class="card-title">Best tips</h2>
+            <div id="tip-1">
+                <p id="tip-1-p">The Pomodoro Technique is a great method if you struggle to focus. However, to work efficiently, you need to avoid
+                distractions. But how do you do that? First, identify what distracts you and create a new habit to minimize it. For
+                example, if you often get distracted by your phone before starting a Pomodoro session, try leaving it in another room.
+                This way, you can stay focused and make the most of your study time.</p>
+                <img src="images/tips-1.webp" alt="Cellphone distraction" class="photo-Julia" loading="lazy">
+            </div>
+            <div id="tip-2">
+                <img src="images/tips-2.webp" alt="Messy desk" loading="lazy">
+                <p>Another helpful tip is to keep your study area clean and organized. Students often get distracted by simple things
+                around them, such as clutter, unnecessary objects, or things that remind them of other tasks. Having a clean workspace
+                helps you stay focused and makes it easier to find everything you need. Before starting your study session, take a few
+                minutes to organize your desk and remove anything that might distract you.</p>
+        
+            </div>
+        </section>
+        <section class="card">
+            <h2 class="card-title">Recommended Links</h2>
+            <ul>
+                <li><a href="https://www.utsc.utoronto.ca/learningstrategies/staying-focused">Staying Focused</a></li>
+                <li><a href="https://www.monash.edu/student-academic-success/goal-setting-and-time-management/key-time-management-skills">Key time management skills</a></li>
+                <li><a href="https://www.pomodorotechnique.com/">The Official Pomodoro Technique Site</a></li>
+                <li><a href="https://www.colorado.edu/sasc/academics/study-tips">Study Tips</a></li>
+                <li><a href="https://success.oregonstate.edu/learning-corner/studying/concentration-distraction">Concentration & Distraction</a></li>
+            </ul>
+        </section>
     </main>
     <footer>
         <p>&copy; <span id="currentyear"></span> Julia Garcia - Asuncion, Paraguay. </p>
